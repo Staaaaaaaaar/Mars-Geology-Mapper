@@ -31,7 +31,7 @@ collections (Python标准库)
 
 ### 📥 第一步：克隆项目
 ```bash
-git clone [项目仓库URL]
+git clone https://github.com/Staaaaaaaaar/Mars-Geology-Mapper.git
 cd Mars-Geology-Mapper
 ```
 
